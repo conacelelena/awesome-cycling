@@ -11,6 +11,7 @@
 ### 💦 Training
 * [TrainingPeaks](https://www.trainingpeaks.com/)
 * [Strava](https://strava.com)
+* [VeloVostra](https://velovostra.com/) - Strava-adaptive training planner that builds base/build/peak plans around your schedule and reshapes the week from your actual rides. Exports to Zwift (.zwo), Garmin and Wahoo (.fit), and calendar.
 
 ### Online Shopping
 
